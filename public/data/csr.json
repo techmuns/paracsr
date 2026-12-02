@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T17:28:27.825Z",
+  "updated_at": "2026-12-02T17:29:41.035Z",
   "count": 200,
   "companies": {
     "500049": {
@@ -38,7 +38,7 @@
       "generated_at": "2026-09-17T14:08:36.819Z"
     },
     "500103": {
-      "rank": 183,
+      "rank": 184,
       "name": "Bharat Heavy Electricals Limited",
       "ticker": "500103",
       "exchange": "BSE",
@@ -400,7 +400,7 @@
       "sector_detail": "Private Sector Bank"
     },
     "500251": {
-      "rank": 172,
+      "rank": 173,
       "name": "Trent Limited",
       "ticker": "500251",
       "exchange": "BSE",
@@ -1485,7 +1485,7 @@
       "generated_at": "2026-09-17T14:17:32.644Z"
     },
     "520056": {
-      "rank": 173,
+      "rank": 174,
       "name": "TVS Holdings Limited",
       "ticker": "520056",
       "exchange": "BSE",
@@ -1628,7 +1628,7 @@
       "generated_at": "2026-09-17T14:47:04.928Z"
     },
     "532144": {
-      "rank": 180,
+      "rank": 181,
       "name": "Welspun Corp Limited",
       "ticker": "532144",
       "exchange": "BSE",
@@ -1974,7 +1974,7 @@
       "generated_at": "2026-10-16T00:20:31.410Z"
     },
     "539437": {
-      "rank": 181,
+      "rank": 182,
       "name": "IDFC First Bank Limited",
       "ticker": "539437",
       "exchange": "BSE",
@@ -5857,7 +5857,7 @@
       "generated_at": "2026-10-16T00:19:19.393Z"
     },
     "GUJENERGY": {
-      "rank": 176,
+      "rank": 177,
       "name": "Gujarat Energy Limited",
       "ticker": "GUJENERGY",
       "exchange": "NSEI",
@@ -6398,7 +6398,7 @@
       "generated_at": "2026-09-17T14:47:24.066Z"
     },
     "BHARTIHEXA": {
-      "rank": 171,
+      "rank": 172,
       "name": "Bharti Hexacom Limited",
       "ticker": "BHARTIHEXA",
       "exchange": "NSEI",
@@ -6406,12 +6406,12 @@
       "sector_detail": "Telecom - Cellular & Fixed line services",
       "is_psu": false,
       "pat_client_cr": 1733.2,
-      "pat_screener_cr": null,
-      "pat_screener_fy": null,
+      "pat_screener_cr": 1733,
+      "pat_screener_fy": "FY26",
       "pat_basis": "consolidated",
-      "pat_cr": 1733.2,
+      "pat_cr": 1733,
       "pat_mismatch": false,
-      "pat_delta_pct": null,
+      "pat_delta_pct": -0.01,
       "fy_used": "FY26",
       "csr_spent_cr": 15.7,
       "csr_obligation_cr": 23.9,
@@ -6435,7 +6435,7 @@
       "generated_at": "2026-09-17T14:47:40.831Z"
     },
     "HAVELLS": {
-      "rank": 174,
+      "rank": 175,
       "name": "Havells India Limited",
       "ticker": "HAVELLS",
       "exchange": "NSEI",
@@ -6470,7 +6470,7 @@
       "generated_at": "2026-09-17T14:48:29.191Z"
     },
     "LGEINDIA": {
-      "rank": 175,
+      "rank": 176,
       "name": "LG Electronics India Limited",
       "ticker": "LGEINDIA",
       "exchange": "NSEI",
@@ -6478,12 +6478,12 @@
       "sector_detail": "Household Appliances",
       "is_psu": false,
       "pat_client_cr": 1685.09,
-      "pat_screener_cr": null,
-      "pat_screener_fy": null,
+      "pat_screener_cr": 1685,
+      "pat_screener_fy": "FY26",
       "pat_basis": "consolidated",
-      "pat_cr": 1685.09,
+      "pat_cr": 1685,
       "pat_mismatch": false,
-      "pat_delta_pct": null,
+      "pat_delta_pct": -0.01,
       "fy_used": "FY26",
       "csr_spent_cr": 1.018,
       "csr_obligation_cr": 45.395,
@@ -6506,7 +6506,7 @@
       "generated_at": "2026-09-17T14:48:45.461Z"
     },
     "SOLARINDS": {
-      "rank": 177,
+      "rank": 178,
       "name": "Solar Industries India Limited",
       "ticker": "SOLARINDS",
       "exchange": "NSEI",
@@ -6613,7 +6613,7 @@
       "generated_at": "2026-09-17T14:49:42.029Z"
     },
     "ICICIPRULI": {
-      "rank": 182,
+      "rank": 183,
       "name": "ICICI Prudential Life Insurance Company Limited",
       "ticker": "ICICIPRULI",
       "exchange": "NSEI",
@@ -6686,7 +6686,7 @@
       "generated_at": "2026-09-17T14:51:15.033Z"
     },
     "JIOFIN": {
-      "rank": 184,
+      "rank": 185,
       "name": "Jio Financial Services Limited",
       "ticker": "JIOFIN",
       "exchange": "NSEI",
@@ -6721,7 +6721,7 @@
       "generated_at": "2026-09-17T14:51:30.547Z"
     },
     "COFORGE": {
-      "rank": 185,
+      "rank": 171,
       "name": "Coforge Limited",
       "ticker": "COFORGE",
       "exchange": "NSEI",
@@ -6729,12 +6729,12 @@
       "sector_detail": "Computers - Software & Consulting",
       "is_psu": false,
       "pat_client_cr": 1555.7,
-      "pat_screener_cr": null,
-      "pat_screener_fy": null,
+      "pat_screener_cr": 1745,
+      "pat_screener_fy": "FY26",
       "pat_basis": "consolidated",
-      "pat_cr": 1555.7,
-      "pat_mismatch": false,
-      "pat_delta_pct": null,
+      "pat_cr": 1745,
+      "pat_mismatch": true,
+      "pat_delta_pct": 12.17,
       "fy_used": "FY26",
       "csr_spent_cr": 16.9,
       "csr_obligation_cr": 16.9,
@@ -6863,7 +6863,7 @@
       "generated_at": "2026-09-17T14:53:01.452Z"
     },
     "CESC": {
-      "rank": 179,
+      "rank": 180,
       "name": "CESC Limited",
       "ticker": "CESC",
       "exchange": "NSEI",
@@ -7187,7 +7187,7 @@
       "generated_at": "2026-10-02T01:39:08.566Z"
     },
     "DIXON": {
-      "rank": 178,
+      "rank": 179,
       "name": "Dixon Technologies (India) Limited",
       "ticker": "DIXON",
       "exchange": "NSEI",
