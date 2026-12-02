@@ -32,7 +32,7 @@
     },
     "500163": {
       "status": "done",
-      "updated_at": "2026-11-16T01:52:46.917Z",
+      "updated_at": "2026-12-02T17:29:45.986Z",
       "error": null
     },
     "500182": {
@@ -162,7 +162,7 @@
     },
     "506480": {
       "status": "done",
-      "updated_at": "2026-11-16T01:52:52.792Z",
+      "updated_at": "2026-12-02T17:29:51.857Z",
       "error": null
     },
     "507685": {
@@ -282,7 +282,7 @@
     },
     "543220": {
       "status": "done",
-      "updated_at": "2026-11-16T01:53:09.543Z",
+      "updated_at": "2026-12-02T17:30:08.732Z",
       "error": null
     },
     "SBIN": {
@@ -962,42 +962,42 @@
     },
     "JSWINFRA": {
       "status": "done",
-      "updated_at": "2026-11-16T01:52:49.571Z",
+      "updated_at": "2026-12-02T17:29:48.714Z",
       "error": null
     },
     "PREMIERENE": {
       "status": "done",
-      "updated_at": "2026-11-16T01:52:55.482Z",
+      "updated_at": "2026-12-02T17:29:54.576Z",
       "error": null
     },
     "PIRAMALFIN": {
       "status": "done",
-      "updated_at": "2026-11-16T01:52:58.212Z",
+      "updated_at": "2026-12-02T17:29:57.330Z",
       "error": null
     },
     "REDINGTON": {
       "status": "done",
-      "updated_at": "2026-11-16T01:53:00.935Z",
+      "updated_at": "2026-12-02T17:30:00.127Z",
       "error": null
     },
     "SOUTHBANK": {
       "status": "done",
-      "updated_at": "2026-11-16T01:53:03.664Z",
+      "updated_at": "2026-12-02T17:30:02.839Z",
       "error": null
     },
     "NAUKRI": {
       "status": "done",
-      "updated_at": "2026-11-16T01:53:06.382Z",
+      "updated_at": "2026-12-02T17:30:05.562Z",
       "error": null
     },
     "SUNTV": {
       "status": "done",
-      "updated_at": "2026-11-16T01:53:12.187Z",
+      "updated_at": "2026-12-02T17:30:11.439Z",
       "error": null
     },
     "DIXON": {
       "status": "done",
-      "updated_at": "2026-11-16T01:53:14.851Z",
+      "updated_at": "2026-12-02T17:30:13.919Z",
       "error": null
     }
   }
