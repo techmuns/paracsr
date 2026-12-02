@@ -17,7 +17,7 @@
     },
     "500110": {
       "status": "done",
-      "updated_at": "2026-11-16T01:48:39.953Z",
+      "updated_at": "2026-12-02T17:25:36.492Z",
       "error": null
     },
     "500114": {
@@ -67,7 +67,7 @@
     },
     "500390": {
       "status": "done",
-      "updated_at": "2026-11-16T01:48:57.344Z",
+      "updated_at": "2026-12-02T17:25:53.991Z",
       "error": null
     },
     "500400": {
@@ -117,7 +117,7 @@
     },
     "500530": {
       "status": "done",
-      "updated_at": "2026-11-16T01:49:05.734Z",
+      "updated_at": "2026-12-02T17:26:02.492Z",
       "error": null
     },
     "500570": {
@@ -127,7 +127,7 @@
     },
     "500620": {
       "status": "done",
-      "updated_at": "2026-11-16T01:48:54.286Z",
+      "updated_at": "2026-12-02T17:25:50.658Z",
       "error": null
     },
     "500696": {
@@ -237,7 +237,7 @@
     },
     "532343": {
       "status": "done",
-      "updated_at": "2026-11-16T01:48:45.910Z",
+      "updated_at": "2026-12-02T17:25:42.263Z",
       "error": null
     },
     "532454": {
@@ -247,7 +247,7 @@
     },
     "532466": {
       "status": "done",
-      "updated_at": "2026-11-16T01:49:19.534Z",
+      "updated_at": "2026-12-02T17:26:15.958Z",
       "error": null
     },
     "532629": {
@@ -637,97 +637,97 @@
     },
     "ICICIAMC": {
       "status": "done",
-      "updated_at": "2026-11-16T01:48:31.159Z",
+      "updated_at": "2026-12-02T17:25:27.941Z",
       "error": null
     },
     "JSL": {
       "status": "done",
-      "updated_at": "2026-11-16T01:48:33.858Z",
+      "updated_at": "2026-12-02T17:25:30.625Z",
       "error": null
     },
     "SUZLON": {
       "status": "done",
-      "updated_at": "2026-11-16T01:48:36.569Z",
+      "updated_at": "2026-12-02T17:25:33.316Z",
       "error": null
     },
     "TMCV": {
       "status": "done",
-      "updated_at": "2026-11-16T01:48:42.582Z",
+      "updated_at": "2026-12-02T17:25:39.152Z",
       "error": null
     },
     "LTF": {
       "status": "done",
-      "updated_at": "2026-11-16T01:48:48.554Z",
+      "updated_at": "2026-12-02T17:25:44.943Z",
       "error": null
     },
     "DMART": {
       "status": "done",
-      "updated_at": "2026-11-16T01:48:51.215Z",
+      "updated_at": "2026-12-02T17:25:47.358Z",
       "error": null
     },
     "HDFCAMC": {
       "status": "done",
-      "updated_at": "2026-11-16T01:48:59.971Z",
+      "updated_at": "2026-12-02T17:25:56.667Z",
       "error": null
     },
     "M&MFIN": {
       "status": "done",
-      "updated_at": "2026-11-16T01:49:02.623Z",
+      "updated_at": "2026-12-02T17:25:59.384Z",
       "error": null
     },
     "ICICIGI": {
       "status": "done",
-      "updated_at": "2026-11-16T01:49:08.476Z",
+      "updated_at": "2026-12-02T17:26:05.105Z",
       "error": null
     },
     "UCOBANK": {
       "status": "done",
-      "updated_at": "2026-11-16T01:49:11.129Z",
+      "updated_at": "2026-12-02T17:26:07.773Z",
       "error": null
     },
     "POLYCAB": {
       "status": "done",
-      "updated_at": "2026-11-16T01:49:13.777Z",
+      "updated_at": "2026-12-02T17:26:10.177Z",
       "error": null
     },
     "AUBANK": {
       "status": "done",
-      "updated_at": "2026-11-16T01:49:16.437Z",
+      "updated_at": "2026-12-02T17:26:12.822Z",
       "error": null
     },
     "MAZDOCK": {
       "status": "done",
-      "updated_at": "2026-11-16T01:49:22.184Z",
+      "updated_at": "2026-12-02T17:26:18.634Z",
       "error": null
     },
     "DIVISLAB": {
       "status": "done",
-      "updated_at": "2026-11-16T01:49:26.120Z",
+      "updated_at": "2026-12-02T17:26:21.059Z",
       "error": null
     },
     "BAJAJHFL": {
       "status": "done",
-      "updated_at": "2026-11-16T01:49:28.558Z",
+      "updated_at": "2026-12-02T17:26:23.692Z",
       "error": null
     },
     "ASHOKA": {
       "status": "done",
-      "updated_at": "2026-11-16T01:49:31.208Z",
+      "updated_at": "2026-12-02T17:26:26.455Z",
       "error": null
     },
     "HDBFS": {
       "status": "done",
-      "updated_at": "2026-11-16T01:49:33.891Z",
+      "updated_at": "2026-12-02T17:26:29.132Z",
       "error": null
     },
     "BRITANNIA": {
       "status": "done",
-      "updated_at": "2026-11-16T01:49:36.560Z",
+      "updated_at": "2026-12-02T17:26:31.812Z",
       "error": null
     },
     "KARURVYSYA": {
       "status": "done",
-      "updated_at": "2026-11-16T01:49:39.307Z",
+      "updated_at": "2026-12-02T17:26:34.217Z",
       "error": null
     },
     "OBEROIRLTY": {
