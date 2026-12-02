@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-16T01:53:14.886Z",
+  "updated_at": "2026-12-02T17:21:41.797Z",
   "count": 200,
   "companies": {
     "500049": {
@@ -328,19 +328,19 @@
       "generated_at": "2026-09-17T13:59:50.107Z"
     },
     "500228": {
-      "rank": 19,
+      "rank": 18,
       "name": "JSW Steel Limited",
       "ticker": "500228",
       "exchange": "BSE",
       "sector": "Metals & Mining",
       "is_psu": false,
       "pat_client_cr": 22316,
-      "pat_screener_cr": null,
-      "pat_screener_fy": null,
+      "pat_screener_cr": 25508,
+      "pat_screener_fy": "FY26",
       "pat_basis": "consolidated",
-      "pat_cr": 22316,
-      "pat_mismatch": false,
-      "pat_delta_pct": null,
+      "pat_cr": 25508,
+      "pat_mismatch": true,
+      "pat_delta_pct": 14.3,
       "fy_used": "FY26",
       "csr_spent_cr": 185.99,
       "csr_obligation_cr": 185.99,
@@ -1669,12 +1669,12 @@
       "sector": "Banking",
       "is_psu": false,
       "pat_client_cr": 26384.85,
-      "pat_screener_cr": null,
-      "pat_screener_fy": null,
+      "pat_screener_cr": 26548,
+      "pat_screener_fy": "FY26",
       "pat_basis": "consolidated",
-      "pat_cr": 26384.85,
+      "pat_cr": 26548,
       "pat_mismatch": false,
-      "pat_delta_pct": null,
+      "pat_delta_pct": 0.62,
       "fy_used": "FY26",
       "csr_spent_cr": 421.66,
       "csr_obligation_cr": 529.49,
@@ -2840,7 +2840,7 @@
       "generated_at": "2026-09-17T13:57:17.668Z"
     },
     "VEDL": {
-      "rank": 18,
+      "rank": 19,
       "name": "Vedanta Limited",
       "ticker": "VEDL",
       "exchange": "NSEI",
