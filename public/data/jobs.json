@@ -2,7 +2,7 @@
   "jobs": {
     "500049": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:27.916Z",
+      "updated_at": "2026-12-16T09:50:10.786Z",
       "error": null
     },
     "500103": {
@@ -22,7 +22,7 @@
     },
     "500114": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:00.522Z",
+      "updated_at": "2026-12-16T09:50:44.410Z",
       "error": null
     },
     "500124": {
@@ -37,7 +37,7 @@
     },
     "500182": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:33.724Z",
+      "updated_at": "2026-12-16T09:50:16.726Z",
       "error": null
     },
     "500188": {
@@ -62,7 +62,7 @@
     },
     "500257": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:54.051Z",
+      "updated_at": "2026-12-16T09:50:37.556Z",
       "error": null
     },
     "500390": {
@@ -157,7 +157,7 @@
     },
     "505200": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:42.897Z",
+      "updated_at": "2026-12-16T09:50:26.052Z",
       "error": null
     },
     "506480": {
@@ -177,7 +177,7 @@
     },
     "511243": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:57.399Z",
+      "updated_at": "2026-12-16T09:50:40.939Z",
       "error": null
     },
     "512070": {
@@ -217,7 +217,7 @@
     },
     "526371": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:14.333Z",
+      "updated_at": "2026-12-16T09:49:57.170Z",
       "error": null
     },
     "531642": {
@@ -262,7 +262,7 @@
     },
     "532967": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:39.526Z",
+      "updated_at": "2026-12-16T09:50:22.604Z",
       "error": null
     },
     "533148": {
@@ -467,87 +467,87 @@
     },
     "IDBI": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:03.073Z",
+      "updated_at": "2026-12-16T09:49:45.724Z",
       "error": null
     },
     "HAL": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:05.806Z",
+      "updated_at": "2026-12-16T09:49:48.392Z",
       "error": null
     },
     "ULTRACEMCO": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:08.527Z",
+      "updated_at": "2026-12-16T09:49:51.188Z",
       "error": null
     },
     "GAIL": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:11.221Z",
+      "updated_at": "2026-12-16T09:49:53.868Z",
       "error": null
     },
     "INDUSTOWER": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:17.008Z",
+      "updated_at": "2026-12-16T09:49:59.814Z",
       "error": null
     },
     "MAHABANK": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:19.709Z",
+      "updated_at": "2026-12-16T09:50:02.532Z",
       "error": null
     },
     "IRFC": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:22.100Z",
+      "updated_at": "2026-12-16T09:50:04.934Z",
       "error": null
     },
     "OIL": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:24.769Z",
+      "updated_at": "2026-12-16T09:50:07.590Z",
       "error": null
     },
     "NATIONALUM": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:30.597Z",
+      "updated_at": "2026-12-16T09:50:13.537Z",
       "error": null
     },
     "LICHSGFIN": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:36.406Z",
+      "updated_at": "2026-12-16T09:50:19.506Z",
       "error": null
     },
     "HYUNDAI": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:45.575Z",
+      "updated_at": "2026-12-16T09:50:28.838Z",
       "error": null
     },
     "IOB": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:48.262Z",
+      "updated_at": "2026-12-16T09:50:31.626Z",
       "error": null
     },
     "RAYMOND": {
       "status": "done",
-      "updated_at": "2026-12-02T17:23:50.692Z",
+      "updated_at": "2026-12-16T09:50:34.443Z",
       "error": null
     },
     "ZYDUSLIFE": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:03.231Z",
+      "updated_at": "2026-12-16T09:50:47.230Z",
       "error": null
     },
     "LTM": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:05.971Z",
+      "updated_at": "2026-12-16T09:50:50.103Z",
       "error": null
     },
     "GRASIM": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:08.683Z",
+      "updated_at": "2026-12-16T09:50:52.924Z",
       "error": null
     },
     "TATACAP": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:11.120Z",
+      "updated_at": "2026-12-16T09:50:55.771Z",
       "error": null
     },
     "TECHM": {
