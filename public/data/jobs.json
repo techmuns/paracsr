@@ -42,7 +42,7 @@
     },
     "500188": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:14.029Z",
+      "updated_at": "2026-12-16T09:48:57.205Z",
       "error": null
     },
     "500228": {
@@ -87,12 +87,12 @@
     },
     "500440": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:17.742Z",
+      "updated_at": "2026-12-16T09:49:00.824Z",
       "error": null
     },
     "500470": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:35.818Z",
+      "updated_at": "2026-12-16T09:49:18.221Z",
       "error": null
     },
     "500480": {
@@ -107,12 +107,12 @@
     },
     "500490": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:56.027Z",
+      "updated_at": "2026-12-16T09:49:38.305Z",
       "error": null
     },
     "500510": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:01.149Z",
+      "updated_at": "2026-12-16T09:48:44.447Z",
       "error": null
     },
     "500530": {
@@ -132,7 +132,7 @@
     },
     "500696": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:07.596Z",
+      "updated_at": "2026-12-16T09:48:50.774Z",
       "error": null
     },
     "500710": {
@@ -167,12 +167,12 @@
     },
     "507685": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:21.449Z",
+      "updated_at": "2026-12-16T09:49:04.376Z",
       "error": null
     },
     "511218": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:47.233Z",
+      "updated_at": "2026-12-16T09:49:29.812Z",
       "error": null
     },
     "511243": {
@@ -192,7 +192,7 @@
     },
     "512599": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:59.135Z",
+      "updated_at": "2026-12-16T09:49:41.546Z",
       "error": null
     },
     "513683": {
@@ -387,82 +387,82 @@
     },
     "CANBK": {
       "status": "done",
-      "updated_at": "2026-12-02T17:21:46.411Z",
+      "updated_at": "2026-12-16T09:48:29.024Z",
       "error": null
     },
     "HCLTECH": {
       "status": "done",
-      "updated_at": "2026-12-02T17:21:49.179Z",
+      "updated_at": "2026-12-16T09:48:31.893Z",
       "error": null
     },
     "VEDL": {
       "status": "done",
-      "updated_at": "2026-12-02T17:21:51.940Z",
+      "updated_at": "2026-12-16T09:48:34.730Z",
       "error": null
     },
     "M&M": {
       "status": "done",
-      "updated_at": "2026-12-02T17:21:54.679Z",
+      "updated_at": "2026-12-16T09:48:37.572Z",
       "error": null
     },
     "RECLTD": {
       "status": "done",
-      "updated_at": "2026-12-02T17:21:57.419Z",
+      "updated_at": "2026-12-16T09:48:40.391Z",
       "error": null
     },
     "POWERGRID": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:03.885Z",
+      "updated_at": "2026-12-16T09:48:47.116Z",
       "error": null
     },
     "MARUTI": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:10.316Z",
+      "updated_at": "2026-12-16T09:48:53.497Z",
       "error": null
     },
     "ADANIPOWER": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:24.172Z",
+      "updated_at": "2026-12-16T09:49:07.046Z",
       "error": null
     },
     "ADANIPORTS": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:26.906Z",
+      "updated_at": "2026-12-16T09:49:09.727Z",
       "error": null
     },
     "INDIANB": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:29.645Z",
+      "updated_at": "2026-12-16T09:49:12.424Z",
       "error": null
     },
     "SUNPHARMA": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:32.363Z",
+      "updated_at": "2026-12-16T09:49:15.134Z",
       "error": null
     },
     "BAJAJ-AUTO": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:38.547Z",
+      "updated_at": "2026-12-16T09:49:20.892Z",
       "error": null
     },
     "MUTHOOTFIN": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:41.293Z",
+      "updated_at": "2026-12-16T09:49:23.619Z",
       "error": null
     },
     "BANKINDIA": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:44.079Z",
+      "updated_at": "2026-12-16T09:49:26.343Z",
       "error": null
     },
     "BAJAJFINSV": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:49.891Z",
+      "updated_at": "2026-12-16T09:49:32.547Z",
       "error": null
     },
     "GICRE": {
       "status": "done",
-      "updated_at": "2026-12-02T17:22:52.667Z",
+      "updated_at": "2026-12-16T09:49:35.029Z",
       "error": null
     },
     "IDBI": {

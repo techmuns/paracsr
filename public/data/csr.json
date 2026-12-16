@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:48:24.742Z",
+  "updated_at": "2026-12-16T09:49:41.546Z",
   "count": 200,
   "companies": {
     "500049": {
@@ -3319,12 +3319,12 @@
       "sector_detail": "General Insurance",
       "is_psu": true,
       "pat_client_cr": 9662.38,
-      "pat_screener_cr": 9662,
-      "pat_screener_fy": "FY26",
+      "pat_screener_cr": null,
+      "pat_screener_fy": null,
       "pat_basis": "consolidated",
-      "pat_cr": 9662,
+      "pat_cr": 9662.38,
       "pat_mismatch": false,
-      "pat_delta_pct": 0,
+      "pat_delta_pct": null,
       "fy_used": "FY26",
       "csr_spent_cr": 69.28,
       "csr_obligation_cr": 135.78,
