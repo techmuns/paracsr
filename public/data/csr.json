@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:50:55.771Z",
+  "updated_at": "2026-12-16T09:52:10.217Z",
   "count": 200,
   "companies": {
     "500049": {
@@ -1024,7 +1024,7 @@
       "pat_client_cr": 3499.08,
       "pat_screener_cr": null,
       "pat_screener_fy": null,
-      "pat_basis": "standalone",
+      "pat_basis": "consolidated",
       "pat_cr": 3499.08,
       "pat_mismatch": false,
       "pat_delta_pct": null,
@@ -1448,7 +1448,7 @@
       "generated_at": "2026-10-16T00:16:10.441Z"
     },
     "517334": {
-      "rank": 89,
+      "rank": 90,
       "name": "Samvardhana Motherson International Limited",
       "ticker": "517334",
       "exchange": "BSE",
@@ -4214,7 +4214,7 @@
       "generated_at": "2026-11-02T01:28:37.589Z"
     },
     "CIPLA": {
-      "rank": 88,
+      "rank": 89,
       "name": "Cipla Limited",
       "ticker": "CIPLA",
       "exchange": "NSEI",
@@ -4288,7 +4288,7 @@
       "generated_at": "2026-09-17T14:20:12.886Z"
     },
     "ABCAPITAL": {
-      "rank": 90,
+      "rank": 88,
       "name": "Aditya Birla Capital Limited",
       "ticker": "ABCAPITAL",
       "exchange": "NSEI",
@@ -4296,12 +4296,12 @@
       "sector_detail": "Investment Company",
       "is_psu": false,
       "pat_client_cr": 3764.49,
-      "pat_screener_cr": null,
-      "pat_screener_fy": null,
+      "pat_screener_cr": 3864,
+      "pat_screener_fy": "FY26",
       "pat_basis": "consolidated",
-      "pat_cr": 3764.49,
+      "pat_cr": 3864,
       "pat_mismatch": false,
-      "pat_delta_pct": null,
+      "pat_delta_pct": 2.64,
       "fy_used": "FY26",
       "csr_spent_cr": 52.72,
       "csr_obligation_cr": 54.6,

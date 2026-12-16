@@ -27,7 +27,7 @@
     },
     "500124": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:32.347Z",
+      "updated_at": "2026-12-16T09:51:17.874Z",
       "error": null
     },
     "500163": {
@@ -72,7 +72,7 @@
     },
     "500400": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:51.713Z",
+      "updated_at": "2026-12-16T09:51:37.669Z",
       "error": null
     },
     "500420": {
@@ -82,7 +82,7 @@
     },
     "500425": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:18.412Z",
+      "updated_at": "2026-12-16T09:51:03.373Z",
       "error": null
     },
     "500440": {
@@ -142,7 +142,7 @@
     },
     "500790": {
       "status": "done",
-      "updated_at": "2026-12-02T17:25:09.514Z",
+      "updated_at": "2026-12-16T09:51:55.732Z",
       "error": null
     },
     "500850": {
@@ -187,7 +187,7 @@
     },
     "512455": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:57.570Z",
+      "updated_at": "2026-12-16T09:51:43.689Z",
       "error": null
     },
     "512599": {
@@ -197,12 +197,12 @@
     },
     "513683": {
       "status": "done",
-      "updated_at": "2026-12-02T17:25:00.913Z",
+      "updated_at": "2026-12-16T09:51:47.021Z",
       "error": null
     },
     "517334": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:43.248Z",
+      "updated_at": "2026-12-16T09:51:29.018Z",
       "error": null
     },
     "520056": {
@@ -252,7 +252,7 @@
     },
     "532629": {
       "status": "done",
-      "updated_at": "2026-12-02T17:25:15.612Z",
+      "updated_at": "2026-12-16T09:52:01.734Z",
       "error": null
     },
     "532767": {
@@ -552,87 +552,87 @@
     },
     "TECHM": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:15.046Z",
+      "updated_at": "2026-12-16T09:50:59.957Z",
       "error": null
     },
     "CENTRALBK": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:21.101Z",
+      "updated_at": "2026-12-16T09:51:06.140Z",
       "error": null
     },
     "DLF": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:23.810Z",
+      "updated_at": "2026-12-16T09:51:08.906Z",
       "error": null
     },
     "FEDERALBNK": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:26.534Z",
+      "updated_at": "2026-12-16T09:51:11.681Z",
       "error": null
     },
     "ASIANPAINT": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:29.239Z",
+      "updated_at": "2026-12-16T09:51:14.457Z",
       "error": null
     },
     "HUDCO": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:35.000Z",
+      "updated_at": "2026-12-16T09:51:20.636Z",
       "error": null
     },
     "PETRONET": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:37.428Z",
+      "updated_at": "2026-12-16T09:51:23.114Z",
       "error": null
     },
     "CIPLA": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:40.119Z",
+      "updated_at": "2026-12-16T09:51:25.903Z",
       "error": null
     },
     "NHPC": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:45.936Z",
+      "updated_at": "2026-12-16T09:51:31.752Z",
       "error": null
     },
     "ABCAPITAL": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:48.356Z",
+      "updated_at": "2026-12-16T09:51:34.504Z",
       "error": null
     },
     "WAAREEENER": {
       "status": "done",
-      "updated_at": "2026-12-02T17:24:54.409Z",
+      "updated_at": "2026-12-16T09:51:40.442Z",
       "error": null
     },
     "YESBANK": {
       "status": "done",
-      "updated_at": "2026-12-02T17:25:03.627Z",
+      "updated_at": "2026-12-16T09:51:49.774Z",
       "error": null
     },
     "AUROPHARMA": {
       "status": "done",
-      "updated_at": "2026-12-02T17:25:06.384Z",
+      "updated_at": "2026-12-16T09:51:52.531Z",
       "error": null
     },
     "ASHOKLEY": {
       "status": "done",
-      "updated_at": "2026-12-02T17:25:12.225Z",
+      "updated_at": "2026-12-16T09:51:58.485Z",
       "error": null
     },
     "LODHA": {
       "status": "done",
-      "updated_at": "2026-12-02T17:25:18.334Z",
+      "updated_at": "2026-12-16T09:52:04.550Z",
       "error": null
     },
     "SAIL": {
       "status": "done",
-      "updated_at": "2026-12-02T17:25:21.056Z",
+      "updated_at": "2026-12-16T09:52:07.382Z",
       "error": null
     },
     "JINDALSTEL": {
       "status": "done",
-      "updated_at": "2026-12-02T17:25:23.817Z",
+      "updated_at": "2026-12-16T09:52:10.216Z",
       "error": null
     },
     "ICICIAMC": {
