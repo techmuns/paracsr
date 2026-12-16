@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:52:10.217Z",
+  "updated_at": "2026-12-16T09:53:22.132Z",
   "count": 200,
   "companies": {
     "500049": {
@@ -1764,7 +1764,7 @@
       "sector_detail": "Telecom - Cellular & Fixed line services"
     },
     "532466": {
-      "rank": 118,
+      "rank": 119,
       "name": "Oracle Financial Services Software Limited",
       "ticker": "532466",
       "exchange": "BSE",
@@ -4580,7 +4580,7 @@
       "generated_at": "2026-09-17T14:25:08.899Z"
     },
     "ICICIAMC": {
-      "rank": 117,
+      "rank": 118,
       "name": "ICICI Prudential Asset Management Company Limited",
       "ticker": "ICICIAMC",
       "exchange": "NSEI",
@@ -4661,12 +4661,12 @@
       "sector_detail": "Heavy Electrical Equipment",
       "is_psu": false,
       "pat_client_cr": 3163.39,
-      "pat_screener_cr": 3163,
-      "pat_screener_fy": "FY26",
+      "pat_screener_cr": null,
+      "pat_screener_fy": null,
       "pat_basis": "consolidated",
-      "pat_cr": 3163,
+      "pat_cr": 3163.39,
       "pat_mismatch": false,
-      "pat_delta_pct": -0.01,
+      "pat_delta_pct": null,
       "fy_used": "FY26",
       "csr_spent_cr": 12.682,
       "csr_obligation_cr": 11.21,
@@ -4797,7 +4797,7 @@
       "generated_at": "2026-09-17T14:27:34.175Z"
     },
     "HDFCAMC": {
-      "rank": 112,
+      "rank": 111,
       "name": "HDFC Asset Management Company Limited",
       "ticker": "HDFCAMC",
       "exchange": "NSEI",
@@ -4834,7 +4834,7 @@
       "generated_at": "2026-09-17T14:28:22.992Z"
     },
     "M&MFIN": {
-      "rank": 111,
+      "rank": 112,
       "name": "Mahindra & Mahindra Financial Services Limited",
       "ticker": "M&MFIN",
       "exchange": "NSEI",
@@ -4842,12 +4842,12 @@
       "sector_detail": "Non Banking Financial Company (NBFC)",
       "is_psu": false,
       "pat_client_cr": 2854.53,
-      "pat_screener_cr": 2861,
-      "pat_screener_fy": "FY26",
+      "pat_screener_cr": null,
+      "pat_screener_fy": null,
       "pat_basis": "consolidated",
-      "pat_cr": 2861,
+      "pat_cr": 2854.53,
       "pat_mismatch": false,
-      "pat_delta_pct": 0.23,
+      "pat_delta_pct": null,
       "fy_used": "FY26",
       "csr_spent_cr": 47.78,
       "csr_obligation_cr": 47.75,
@@ -4908,7 +4908,7 @@
       "generated_at": "2026-09-17T14:29:24.615Z"
     },
     "UCOBANK": {
-      "rank": 129,
+      "rank": 115,
       "name": "UCO Bank",
       "ticker": "UCOBANK",
       "exchange": "NSEI",
@@ -4916,12 +4916,12 @@
       "sector_detail": "Public Sector Bank",
       "is_psu": true,
       "pat_client_cr": 2767.86,
-      "pat_screener_cr": 2468,
-      "pat_screener_fy": "FY25",
+      "pat_screener_cr": null,
+      "pat_screener_fy": null,
       "pat_basis": "consolidated",
-      "pat_cr": 2468,
-      "pat_mismatch": true,
-      "pat_delta_pct": -10.83,
+      "pat_cr": 2767.86,
+      "pat_mismatch": false,
+      "pat_delta_pct": null,
       "fy_used": "FY26",
       "csr_spent_cr": null,
       "csr_obligation_cr": null,
@@ -4945,7 +4945,7 @@
       "generated_at": "2026-09-17T14:29:41.627Z"
     },
     "POLYCAB": {
-      "rank": 116,
+      "rank": 117,
       "name": "Polycab India Limited",
       "ticker": "POLYCAB",
       "exchange": "NSEI",
@@ -4953,12 +4953,12 @@
       "sector_detail": "Cables - Electricals",
       "is_psu": false,
       "pat_client_cr": 2672.03,
-      "pat_screener_cr": null,
-      "pat_screener_fy": null,
+      "pat_screener_cr": 2708,
+      "pat_screener_fy": "FY26",
       "pat_basis": "consolidated",
-      "pat_cr": 2672.03,
+      "pat_cr": 2708,
       "pat_mismatch": false,
-      "pat_delta_pct": null,
+      "pat_delta_pct": 1.35,
       "fy_used": "FY26",
       "csr_spent_cr": 44.442,
       "csr_obligation_cr": 44.031,
@@ -5019,7 +5019,7 @@
       "generated_at": "2026-09-17T14:30:26.092Z"
     },
     "MAZDOCK": {
-      "rank": 119,
+      "rank": 120,
       "name": "Mazagon Dock Shipbuilders Limited",
       "ticker": "MAZDOCK",
       "exchange": "NSEI",
@@ -5056,7 +5056,7 @@
       "generated_at": "2026-09-17T14:31:00.835Z"
     },
     "DIVISLAB": {
-      "rank": 121,
+      "rank": 122,
       "name": "Divi's Laboratories Limited",
       "ticker": "DIVISLAB",
       "exchange": "NSEI",
@@ -5064,12 +5064,12 @@
       "sector_detail": "Pharmaceuticals",
       "is_psu": false,
       "pat_client_cr": 2568,
-      "pat_screener_cr": null,
-      "pat_screener_fy": null,
+      "pat_screener_cr": 2568,
+      "pat_screener_fy": "FY26",
       "pat_basis": "consolidated",
       "pat_cr": 2568,
       "pat_mismatch": false,
-      "pat_delta_pct": null,
+      "pat_delta_pct": 0,
       "fy_used": "FY26",
       "csr_spent_cr": 37,
       "csr_obligation_cr": 49,
@@ -5093,7 +5093,7 @@
       "generated_at": "2026-09-17T14:31:16.795Z"
     },
     "BAJAJHFL": {
-      "rank": 122,
+      "rank": 123,
       "name": "Bajaj Housing Finance Limited",
       "ticker": "BAJAJHFL",
       "exchange": "NSEI",
@@ -5101,12 +5101,12 @@
       "sector_detail": "Housing Finance Company",
       "is_psu": false,
       "pat_client_cr": 2560.34,
-      "pat_screener_cr": 2560,
-      "pat_screener_fy": "FY26",
+      "pat_screener_cr": null,
+      "pat_screener_fy": null,
       "pat_basis": "consolidated",
-      "pat_cr": 2560,
+      "pat_cr": 2560.34,
       "pat_mismatch": false,
-      "pat_delta_pct": -0.01,
+      "pat_delta_pct": null,
       "fy_used": "FY26",
       "csr_spent_cr": 43.83,
       "csr_obligation_cr": 41.94,
@@ -5129,7 +5129,7 @@
       "generated_at": "2026-09-17T14:31:35.582Z"
     },
     "ASHOKA": {
-      "rank": 120,
+      "rank": 121,
       "name": "Ashoka Buildcon Limited",
       "ticker": "ASHOKA",
       "exchange": "NSEI",
@@ -5202,7 +5202,7 @@
       "generated_at": "2026-09-17T14:32:11.701Z"
     },
     "BRITANNIA": {
-      "rank": 123,
+      "rank": 124,
       "name": "Britannia Industries Limited",
       "ticker": "BRITANNIA",
       "exchange": "NSEI",
@@ -5239,7 +5239,7 @@
       "generated_at": "2026-09-17T14:32:30.242Z"
     },
     "KARURVYSYA": {
-      "rank": 124,
+      "rank": 125,
       "name": "The Karur Vysya Bank Limited",
       "ticker": "KARURVYSYA",
       "exchange": "NSEI",
@@ -5247,12 +5247,12 @@
       "sector_detail": "Private Sector Bank",
       "is_psu": false,
       "pat_client_cr": 2510.33,
-      "pat_screener_cr": null,
-      "pat_screener_fy": null,
+      "pat_screener_cr": 2510,
+      "pat_screener_fy": "FY26",
       "pat_basis": "consolidated",
-      "pat_cr": 2510.33,
+      "pat_cr": 2510,
       "pat_mismatch": false,
-      "pat_delta_pct": null,
+      "pat_delta_pct": -0.01,
       "fy_used": "FY26",
       "csr_spent_cr": 40.65,
       "csr_obligation_cr": 40.65,
@@ -5277,7 +5277,7 @@
       "generated_at": "2026-11-02T01:30:50.495Z"
     },
     "OBEROIRLTY": {
-      "rank": 125,
+      "rank": 126,
       "name": "Oberoi Realty Limited",
       "ticker": "OBEROIRLTY",
       "exchange": "NSEI",
@@ -5312,7 +5312,7 @@
       "generated_at": "2026-09-17T14:33:06.228Z"
     },
     "BSE": {
-      "rank": 126,
+      "rank": 127,
       "name": "BSE Limited",
       "ticker": "BSE",
       "exchange": "NSEI",
@@ -5347,7 +5347,7 @@
       "generated_at": "2026-09-17T14:33:24.104Z"
     },
     "SBILIFE": {
-      "rank": 127,
+      "rank": 128,
       "name": "SBI Life Insurance Company Limited",
       "ticker": "SBILIFE",
       "exchange": "NSEI",
@@ -5492,7 +5492,7 @@
       "generated_at": "2026-09-17T14:34:30.214Z"
     },
     "TORNTPOWER": {
-      "rank": 128,
+      "rank": 129,
       "name": "Torrent Power Limited",
       "ticker": "TORNTPOWER",
       "exchange": "NSEI",
@@ -6650,7 +6650,7 @@
       "generated_at": "2026-09-17T14:50:37.116Z"
     },
     "SIEMENS": {
-      "rank": 115,
+      "rank": 116,
       "name": "Siemens Limited",
       "ticker": "SIEMENS",
       "exchange": "NSEI",
