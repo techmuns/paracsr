@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:54:34.012Z",
+  "updated_at": "2026-12-16T09:55:17.046Z",
   "count": 200,
   "companies": {
     "500049": {
@@ -6045,12 +6045,12 @@
       "sector_detail": "Life Insurance",
       "is_psu": false,
       "pat_client_cr": 1912.32,
-      "pat_screener_cr": null,
-      "pat_screener_fy": null,
+      "pat_screener_cr": 1912,
+      "pat_screener_fy": "FY26",
       "pat_basis": "consolidated",
-      "pat_cr": 1912.32,
+      "pat_cr": 1912,
       "pat_mismatch": false,
-      "pat_delta_pct": null,
+      "pat_delta_pct": -0.02,
       "fy_used": "FY26",
       "csr_spent_cr": 11.67,
       "csr_obligation_cr": 11.67,
@@ -6266,12 +6266,12 @@
       "sector_detail": "Residential, Commercial Projects",
       "is_psu": false,
       "pat_client_cr": 1850.2,
-      "pat_screener_cr": null,
-      "pat_screener_fy": null,
+      "pat_screener_cr": 1841,
+      "pat_screener_fy": "FY26",
       "pat_basis": "consolidated",
-      "pat_cr": 1850.2,
+      "pat_cr": 1841,
       "pat_mismatch": false,
-      "pat_delta_pct": null,
+      "pat_delta_pct": -0.5,
       "fy_used": "FY26",
       "csr_spent_cr": 13.44,
       "csr_obligation_cr": 13.44,
@@ -6320,7 +6320,7 @@
         "page": null
       },
       "model": null,
-      "generated_at": "2026-12-02T17:28:27.825Z"
+      "generated_at": "2026-12-16T09:55:17.046Z"
     },
     "PATANJALI": {
       "rank": 167,
