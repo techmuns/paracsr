@@ -47,12 +47,12 @@
     },
     "500228": {
       "status": "done",
-      "updated_at": "2026-12-02T17:21:18.678Z",
+      "updated_at": "2026-12-16T09:48:01.134Z",
       "error": null
     },
     "500247": {
       "status": "done",
-      "updated_at": "2026-12-02T17:21:27.996Z",
+      "updated_at": "2026-12-16T09:48:10.485Z",
       "error": null
     },
     "500251": {
@@ -122,7 +122,7 @@
     },
     "500570": {
       "status": "done",
-      "updated_at": "2026-12-02T17:20:34.309Z",
+      "updated_at": "2026-12-16T09:47:16.980Z",
       "error": null
     },
     "500620": {
@@ -232,7 +232,7 @@
     },
     "532215": {
       "status": "done",
-      "updated_at": "2026-12-02T17:21:09.417Z",
+      "updated_at": "2026-12-16T09:47:51.819Z",
       "error": null
     },
     "532343": {
@@ -242,7 +242,7 @@
     },
     "532454": {
       "status": "done",
-      "updated_at": "2026-12-02T17:21:05.589Z",
+      "updated_at": "2026-12-16T09:47:47.917Z",
       "error": null
     },
     "532466": {
@@ -287,102 +287,102 @@
     },
     "SBIN": {
       "status": "done",
-      "updated_at": "2026-12-02T17:20:30.589Z",
+      "updated_at": "2026-12-16T09:47:13.318Z",
       "error": null
     },
     "RELIANCE": {
       "status": "done",
-      "updated_at": "2026-12-02T17:20:37.104Z",
+      "updated_at": "2026-12-16T09:47:19.679Z",
       "error": null
     },
     "HDFCBANK": {
       "status": "done",
-      "updated_at": "2026-12-02T17:20:39.870Z",
+      "updated_at": "2026-12-16T09:47:22.432Z",
       "error": null
     },
     "LICI": {
       "status": "done",
-      "updated_at": "2026-12-02T17:21:41.796Z",
+      "updated_at": "2026-12-16T09:48:24.742Z",
       "error": null
     },
     "ICICIBANK": {
       "status": "done",
-      "updated_at": "2026-12-02T17:20:42.662Z",
+      "updated_at": "2026-12-16T09:47:25.179Z",
       "error": null
     },
     "TCS": {
       "status": "done",
-      "updated_at": "2026-12-02T17:20:45.401Z",
+      "updated_at": "2026-12-16T09:47:27.970Z",
       "error": null
     },
     "IOC": {
       "status": "done",
-      "updated_at": "2026-12-02T17:20:48.142Z",
+      "updated_at": "2026-12-16T09:47:30.715Z",
       "error": null
     },
     "ONGC": {
       "status": "done",
-      "updated_at": "2026-12-02T17:20:50.868Z",
+      "updated_at": "2026-12-16T09:47:33.405Z",
       "error": null
     },
     "IDEA": {
       "status": "done",
-      "updated_at": "2026-12-02T17:20:53.603Z",
+      "updated_at": "2026-12-16T09:47:36.128Z",
       "error": null
     },
     "COALINDIA": {
       "status": "done",
-      "updated_at": "2026-12-02T17:20:56.328Z",
+      "updated_at": "2026-12-16T09:47:38.829Z",
       "error": null
     },
     "INFY": {
       "status": "done",
-      "updated_at": "2026-12-02T17:20:59.086Z",
+      "updated_at": "2026-12-16T09:47:41.565Z",
       "error": null
     },
     "NTPC": {
       "status": "done",
-      "updated_at": "2026-12-02T17:21:01.838Z",
+      "updated_at": "2026-12-16T09:47:44.308Z",
       "error": null
     },
     "PFC": {
       "status": "done",
-      "updated_at": "2026-12-02T17:21:12.180Z",
+      "updated_at": "2026-12-16T09:47:54.659Z",
       "error": null
     },
     "BPCL": {
       "status": "done",
-      "updated_at": "2026-12-02T17:21:14.931Z",
+      "updated_at": "2026-12-16T09:47:57.501Z",
       "error": null
     },
     "ITC": {
       "status": "done",
-      "updated_at": "2026-12-02T17:21:21.425Z",
+      "updated_at": "2026-12-16T09:48:03.827Z",
       "error": null
     },
     "BANKBARODA": {
       "status": "done",
-      "updated_at": "2026-12-02T17:21:39.027Z",
+      "updated_at": "2026-12-16T09:48:21.909Z",
       "error": null
     },
     "UNIONBANK": {
       "status": "done",
-      "updated_at": "2026-12-02T17:21:24.212Z",
+      "updated_at": "2026-12-16T09:48:06.579Z",
       "error": null
     },
     "BAJFINANCE": {
       "status": "done",
-      "updated_at": "2026-12-02T17:21:30.737Z",
+      "updated_at": "2026-12-16T09:48:13.341Z",
       "error": null
     },
     "PNB": {
       "status": "done",
-      "updated_at": "2026-12-02T17:21:36.262Z",
+      "updated_at": "2026-12-16T09:48:19.027Z",
       "error": null
     },
     "HINDPETRO": {
       "status": "done",
-      "updated_at": "2026-12-02T17:21:33.498Z",
+      "updated_at": "2026-12-16T09:48:16.177Z",
       "error": null
     },
     "CANBK": {
