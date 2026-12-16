@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:56:30.181Z",
+  "updated_at": "2026-12-16T09:57:03.111Z",
   "count": 200,
   "companies": {
     "500049": {
@@ -7014,12 +7014,12 @@
       "sector_detail": "Housing Finance Company",
       "is_psu": false,
       "pat_client_cr": 1504.31,
-      "pat_screener_cr": 1506,
-      "pat_screener_fy": "FY26",
+      "pat_screener_cr": null,
+      "pat_screener_fy": null,
       "pat_basis": "consolidated",
-      "pat_cr": 1506,
+      "pat_cr": 1504.31,
       "pat_mismatch": false,
-      "pat_delta_pct": 0.11,
+      "pat_delta_pct": null,
       "fy_used": "FY26",
       "csr_spent_cr": 13.37,
       "csr_obligation_cr": 11.71,
